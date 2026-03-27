@@ -1,0 +1,17 @@
+requests>=2.28.0
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+PyMuPDF>=1.23.0
+deep-translator>=1.9.0
+numpy>=1.24.0
+
+# ── Embedding（NV-Embed-v2 本地推理）────────────────────────────────
+torch>=2.0.0
+transformers>=4.36.0,<4.43.0
+datasets>=2.0.0          # modeling_nvembed.py 依賴
+einops>=0.6.0            # modeling_nvembed.py 依賴
+
+# ── TF-IDF fallback（無 GPU 環境備援）────────────────────────────────
+scikit-learn>=1.3.0
+
+# pdfplumber>=0.9.0  # 備用 PDF 解析器，如 PyMuPDF 安裝失敗可啟用
